@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Manga Translator</string>
+
+    <string name="btn_gallery">Pilih Gambar</string>
+    <string name="btn_camera">Kamera</string>
+    <string name="btn_translate">Terjemahkan</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_share">Bagikan</string>
+    <string name="label_source_lang">Bahasa sumber</string>
+    <string name="label_target_lang">Terjemahkan ke</string>
+    <string name="hint_pick_image">Pilih gambar manga dari galeri atau ambil foto untuk mulai menerjemahkan</string>
+    <string name="status_downloading_model">Mengunduh model bahasa (sekali saja, butuh internet)…</string>
+    <string name="status_recognizing">Mendeteksi teks…</string>
+    <string name="status_translating">Menerjemahkan…</string>
+    <string name="status_rendering">Menyusun hasil…</string>
+    <string name="status_done">Selesai</string>
+    <string name="status_no_text_found">Tidak ada teks terdeteksi pada gambar ini</string>
+    <string name="error_generic">Terjadi kesalahan: %1$s</string>
+    <string name="saved_to_gallery">Tersimpan di galeri</string>
+    <string name="toggle_show_original">Tampilkan asli</string>
+    <string name="toggle_show_translated">Tampilkan terjemahan</string>
+
+    <string-array name="source_languages">
+        <item>Deteksi otomatis</item>
+        <item>Jepang</item>
+        <item>Korea</item>
+        <item>Mandarin</item>
+        <item>Inggris</item>
+    </string-array>
+
+    <string-array name="target_languages">
+        <item>Indonesia</item>
+        <item>Inggris</item>
+    </string-array>
+</resources>
